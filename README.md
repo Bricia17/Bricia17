@@ -1,41 +1,46 @@
 # ¡Hola! Soy Bricia Méndez 👋 
-### **Data Analyst | Especialista en Business Intelligence** 📈 
+### **Data Analyst | Project Logistics Expert | Bilingual (ESP/ENG)** 📈 
 
 Me apasiona transformar datos crudos en historias visuales que impulsan la toma de decisiones estratégicas. Cuento con una sólida formación en análisis de datos y experiencia aplicada en la **optimización de procesos de manufactura** mediante el uso de **Power BI y SQL**. --- 
 
-## 🚀 Sobre mí:
-Actualmente me desempeño como **Data Analyst**, donde me enfoco en la creación de ecosistemas de datos robustos. Mi enfoque principal es la eficiencia operativa, especialmente en el control de inventarios y la gestión financiera de activos. * 
+Soy un profesional en **transición hacia el sector IT**, fusionando más de 8 años de experiencia en gestión operativa y financiera en empresas de alto nivel (como **Credit Suisse**, **Visa**) con el poder del análisis de datos moderno. 
 
-🔍 **Especialidad:** Modelado de datos (Star Schema) y limpieza avanzada de datos (ETL). * 
+Mi objetivo es aplicar mi capacidad analítica y de gestión de proyectos para optimizar procesos de toma de decisiones mediante el uso de **Python, SQL y Power BI**.
 
-💡 **Enfoque:** Reducir la incertidumbre mediante métricas claras como el Revenue Implícito y la valoración de stock inmovilizado. * 
+---
+## 🏗️ El "Merge" de mis dos mundos
 
-🎓 **Formación:** Estudiante de análisis de datos con enfoque en tecnologías Microsoft. —
+### **De la Gestión de Proyectos...** 🏢
+En mi etapa en **Corporate Real Estate**, desarrollé una visión 360° del negocio:
+* **Logística y Ejecución:** Coordinación de proyectos de post-construcción y mantenimiento.
+* **Finanzas Corporativas:** Control de presupuestos, asignación de **Centros de Costos** y liquidación de facturas.
+* **Comunicación Global:** Reporte directo a **Nueva York** en inglés, gestionando expectativas de stakeholders internacionales.
 
- ## 🛠️ Mi Stack Tecnológico * 
- 
- **Visualización de Datos:    
- ** Power BI (DAX avanzado, Power Query). * 
- **Bases de Datos:    
- ** SQL para la manipulación y extracción de datos complejos. * 
- **Herramientas de Análisis:    
- ** Excel avanzado y gestión de bases de datos de Kaggle. * 
- **Soft Skills:    
- ** Resolución de problemas, comunicación asertiva y visión de negocio. --- 
+### **... a la Analítica de Datos (IT)** 💻
+Hoy, potencio esa experiencia con herramientas tecnológicas para eliminar procesos manuales:
+* **Automatización:** Donde antes asignaba centros de costos manualmente, hoy diseño modelos de datos que lo hacen de forma eficiente.
+* **Visualización:** Traduzco reportes escritos y fotos de obra en **Dashboards dinámicos** que muestran KPIs de rendimiento y ahorro.
+* **Predicción:** Utilizo **Series Temporales** para anticipar necesidades de mantenimiento y flujo de caja.
 
-## 💾 Tecnologías y Herramientas
-He estructurado mi caja de herramientas para cubrir todo el ciclo de vida del dato, desde la extracción hasta la visualización estratégica:
-Programación & Análisis🐍 Python (Pandas, NumPy, Matplotlib, Seaborn)   
-Bases de Datos🗄️ SQL (Querying, Joins, Agregaciones)   
-Business Intelligence📊 Power BI (DAX, Power Query, Storytelling)   
-Ingeniería de Datos⚙️ ETL y Limpieza de datos   
-Analítica Avanzada📈 EDA (Análisis Exploratorio), Series temporales, Modelado  
+---
 
-## 🏗️ Proyectos Destacados  **1. Sistema de Inteligencia para Manufactura de Bebidas**     
-🍾 Desarrollé una solución integral para **XYZ Manufacturing Company** orientada al control total de inventarios:     
-* * **Métricas DAX:** Creación de indicadores de **Valor de Inventario** y **Capital Inmovilizado** mediante funciones `SUMX` y `RELATED`.    
-* * **Segmentación ABC:** Implementación de análisis de rotación para identificar productos críticos de alto consumo.    
-* * **Integración:** Consolidación de múltiples fuentes CSV (Ventas, Inventario y Proveedores) en un solo modelo relacional. --- 
+## 🛠️ Tecnologías y Herramientas
+
+| Categoría | Herramientas |
+| :--- | :--- |
+| **Data Science** | Python (`Pandas`, `NumPy`), EDA (Análisis Exploratorio), Modelado. |
+| **Bases de Datos** | SQL (Extracción, transformación y limpieza). |
+| **Business Intelligence** | Power BI (DAX avanzado, Power Query), Excel experto. |
+| **Idiomas** | Español (Nativo) / Inglés (Profesional - Reporte a US). |
+
+---
+
+## 📂 Proyecto Destacado: Control de Manufactura e Inventarios
+He aplicado mi experiencia en logística para crear un modelo de **Business Intelligence** que:
+* Valúa el capital inmovilizado mediante **DAX** (`SUMX`, `RELATED`).
+* Clasifica productos mediante **Análisis ABC** y rotación de stock.
+* Integra múltiples fuentes CSV en un esquema de estrella (Star Schema).
+
 
 ## 📫 Conectemos Me encanta colaborar en proyectos que desafíen mis límites técnicos y de análisis. * 
 
