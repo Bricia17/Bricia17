@@ -3,7 +3,7 @@
 
 Me apasiona transformar datos crudos en historias visuales que impulsan la toma de decisiones estratégicas. Cuento con una sólida formación en análisis de datos y experiencia aplicada en la **optimización de procesos de manufactura** mediante el uso de **Power BI y SQL**. --- 
 
-Soy un profesional en **transición hacia el sector IT**, fusionando más de 8 años de experiencia en gestión operativa y financiera en empresas de alto nivel (como **Credit Suisse**, **Visa**) con el poder del análisis de datos moderno. 
+Soy una profesional en **transición hacia el sector IT**, fusionando más de 8 años de experiencia en gestión operativa y financiera en empresas de alto nivel (como **Credit Suisse**, **Visa**) con el poder del análisis de datos moderno. 
 
 Mi objetivo es aplicar mi capacidad analítica y de gestión de proyectos para optimizar procesos de toma de decisiones mediante el uso de **Python, SQL y Power BI**.
 
@@ -36,11 +36,13 @@ Hoy, potencio esa experiencia con herramientas tecnológicas para eliminar proce
 ---
 
 ## ⭐ Proyectos Destacados
+
 🔹 Stock Intelligence Engine
 Motor determinístico de decisión para gestión de inventarios, cálculo de riesgo de quiebre y estimación de pérdida monetaria.
 Incluye lógica operativa basada en cobertura vs. lead time y priorización por impacto financiero.
 
 👉 Repositorio:
+
 https://github.com/DMLLeguizamon/Inventario-Optimizado-XYZ-
 
 ## 📫 Conectemos Me encanta colaborar en proyectos que desafíen mis límites técnicos y de análisis. * 
