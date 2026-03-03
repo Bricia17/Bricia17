@@ -35,7 +35,7 @@ Hoy, potencio esa experiencia con herramientas tecnológicas para eliminar proce
 
 ---
 
-##⭐ Proyectos Destacados
+## ⭐ Proyectos Destacados
 🔹 Stock Intelligence Engine
 Motor determinístico de decisión para gestión de inventarios, cálculo de riesgo de quiebre y estimación de pérdida monetaria.
 Incluye lógica operativa basada en cobertura vs. lead time y priorización por impacto financiero.
