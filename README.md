@@ -35,12 +35,13 @@ Hoy, potencio esa experiencia con herramientas tecnológicas para eliminar proce
 
 ---
 
-## 📂 Proyecto Destacado: Control de Manufactura e Inventarios
-He aplicado mi experiencia en logística para crear un modelo de **Business Intelligence** que:
-* Valúa el capital inmovilizado mediante **DAX** (`SUMX`, `RELATED`).
-* Clasifica productos mediante **Análisis ABC** y rotación de stock.
-* Integra múltiples fuentes CSV en un esquema de estrella (Star Schema).
+##⭐ Proyectos Destacados
+🔹 Stock Intelligence Engine
+Motor determinístico de decisión para gestión de inventarios, cálculo de riesgo de quiebre y estimación de pérdida monetaria.
+Incluye lógica operativa basada en cobertura vs. lead time y priorización por impacto financiero.
 
+👉 Repositorio:
+https://github.com/DMLLeguizamon/Inventario-Optimizado-XYZ-
 
 ## 📫 Conectemos Me encanta colaborar en proyectos que desafíen mis límites técnicos y de análisis. * 
 
